@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T15:39:00.499673+00:00",
+  "generated_at": "2026-12-18T15:37:22.872891+00:00",
   "window": {
-    "from": "2026-12-17",
-    "to": "2027-01-07"
+    "from": "2026-12-18",
+    "to": "2027-01-08"
   },
   "europe_window": {
-    "from": "2026-12-17",
-    "to": "2027-04-16"
+    "from": "2026-12-18",
+    "to": "2027-04-17"
   },
   "macro_window": {
-    "from": "2026-12-17",
-    "to": "2027-06-15"
+    "from": "2026-12-18",
+    "to": "2027-06-16"
   },
   "universe_size": {
     "us": 503,
@@ -19,80 +19,15 @@
   },
   "earnings": [
     {
-      "ticker": "ACN",
-      "company": "Accenture",
-      "region": "us",
-      "date": "2026-12-17",
-      "hour": "bmo",
-      "eps_estimate": 3.9838,
-      "eps_actual": 4.06,
-      "revenue_estimate": 19552155336,
-      "revenue_actual": 19436390000,
-      "quarter": 1,
-      "year": 2027
-    },
-    {
-      "ticker": "CTAS",
-      "company": "Cintas",
-      "region": "us",
-      "date": "2026-12-17",
-      "hour": "bmo",
-      "eps_estimate": 1.3942,
-      "eps_actual": 1.41,
-      "revenue_estimate": 3088940460,
-      "revenue_actual": 3066070000,
-      "quarter": 2,
-      "year": 2027
-    },
-    {
-      "ticker": "FDS",
-      "company": "FactSet",
-      "region": "us",
-      "date": "2026-12-17",
-      "hour": "bmo",
-      "eps_estimate": 5.0447,
-      "eps_actual": 5.25,
-      "revenue_estimate": 649545604,
-      "revenue_actual": 643760000,
-      "quarter": 1,
-      "year": 2027
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "region": "us",
-      "date": "2026-12-17",
-      "hour": "amc",
-      "eps_estimate": 39.3884,
-      "eps_actual": null,
-      "revenue_estimate": 63849053984,
-      "revenue_actual": null,
-      "quarter": 1,
-      "year": 2027
-    },
-    {
-      "ticker": "PAYX",
-      "company": "Paychex",
-      "region": "us",
-      "date": "2026-12-17",
-      "hour": "",
-      "eps_estimate": 1.2992,
-      "eps_actual": null,
-      "revenue_estimate": 1659208204,
-      "revenue_actual": null,
-      "quarter": 2,
-      "year": 2027
-    },
-    {
       "ticker": "CCL",
       "company": "Carnival Corporation",
       "region": "us",
       "date": "2026-12-18",
       "hour": "bmo",
       "eps_estimate": 0.224,
-      "eps_actual": null,
+      "eps_actual": 0.24,
       "revenue_estimate": 6460486563,
-      "revenue_actual": null,
+      "revenue_actual": 6463000000,
       "quarter": 4,
       "year": 2026
     },
@@ -103,9 +38,9 @@
       "date": "2026-12-18",
       "hour": "bmo",
       "eps_estimate": 2.283,
-      "eps_actual": null,
+      "eps_actual": 2.21,
       "revenue_estimate": 3304962672,
-      "revenue_actual": null,
+      "revenue_actual": 3287300000,
       "quarter": 2,
       "year": 2027
     },
@@ -295,7 +230,7 @@
       "region": "europe",
       "date": "2027-02-09",
       "hour": null,
-      "eps_estimate": 0.34225,
+      "eps_estimate": 0.3423,
       "eps_actual": null,
       "revenue_estimate": 64541289730,
       "revenue_actual": null,
@@ -407,9 +342,9 @@
       "region": "europe",
       "date": "2027-02-11",
       "hour": null,
-      "eps_estimate": 2.31847,
+      "eps_estimate": 2.32616,
       "eps_actual": null,
-      "revenue_estimate": 15135554440,
+      "revenue_estimate": 15465110890,
       "revenue_actual": null,
       "quarter": null,
       "year": 2027,
@@ -622,159 +557,9 @@
       "confirmed": false,
       "region": "us",
       "label": "PBI (GDP)"
-    },
-    {
-      "date": "2026-12-17",
-      "type": "ECB",
-      "title": "Decisión de tasas BCE (dic) + proyecciones",
-      "description": "Reunión del Consejo de Gobierno en Fráncfort. Incluye proyecciones macroeconómicas trimestrales.",
-      "source": "ecb.europa.eu",
-      "confirmed": true,
-      "region": "europe",
-      "label": "BCE · Tasa de interés"
     }
   ],
   "company_details": {
-    "ACN": {
-      "ticker": "ACN",
-      "full_name": "Accenture PLC",
-      "industry": "Technology",
-      "country": "IE",
-      "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/ACN.png",
-      "web_url": "https://www.accenture.com/ie-en/",
-      "ipo": "2001-07-19",
-      "market_cap_musd": 130381.52190342263,
-      "shares_outstanding_m": 590.74,
-      "currency": "USD",
-      "price": 215.23,
-      "change": -5.67,
-      "change_pct": -2.5668,
-      "day_high": 227.11,
-      "day_low": 210.63,
-      "prev_close": 220.9,
-      "pe_ttm": 16.0681,
-      "pb": 3.6786,
-      "eps_ttm": 13.5496,
-      "week52_high": 291.09,
-      "week52_low": 118.15,
-      "dividend_yield": 2.9658,
-      "beta": 0.93720776,
-      "roe_ttm": 26.66,
-      "revenue_growth_ttm": 6.47
-    },
-    "CTAS": {
-      "ticker": "CTAS",
-      "full_name": "Cintas Corporation",
-      "industry": "Commercial Services & Supplies",
-      "country": "US",
-      "exchange": "NASDAQ NMS - GLOBAL MARKET",
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CTAS.png",
-      "web_url": "https://www.cintas.com/",
-      "ipo": "1983-01-01",
-      "market_cap_musd": 86399.5713396106,
-      "shares_outstanding_m": 397.08,
-      "currency": "USD",
-      "price": 220.51,
-      "change": 2.92,
-      "change_pct": 1.342,
-      "day_high": 224.91,
-      "day_low": 217.88,
-      "prev_close": 217.59,
-      "pe_ttm": 41.6589,
-      "pb": 13.4602,
-      "eps_ttm": 5.0889,
-      "week52_high": 233.46,
-      "week52_low": 161.16,
-      "dividend_yield": 0.8439,
-      "beta": 0.796278,
-      "roe_ttm": 42.08,
-      "revenue_growth_ttm": 9.51
-    },
-    "FDS": {
-      "ticker": "FDS",
-      "full_name": "FactSet Research Systems Inc.",
-      "industry": "Financial Services",
-      "country": "US",
-      "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/FDS.png",
-      "web_url": "https://www.factset.com/",
-      "ipo": "1996-06-28",
-      "market_cap_musd": 10664.781770639673,
-      "shares_outstanding_m": 35.25,
-      "currency": "USD",
-      "price": 309.73,
-      "change": 7.22,
-      "change_pct": 2.3867,
-      "day_high": 327.54,
-      "day_low": 303.85,
-      "prev_close": 302.51,
-      "pe_ttm": 19.149,
-      "pb": 5.5706,
-      "eps_ttm": 14.552399999999999,
-      "week52_high": 348,
-      "week52_low": 185,
-      "dividend_yield": 1.6072,
-      "beta": 0.67964244,
-      "roe_ttm": 25.61,
-      "revenue_growth_ttm": 6.65
-    },
-    "MU": {
-      "ticker": "MU",
-      "full_name": "Micron Technology, Inc.",
-      "industry": "Semiconductors",
-      "country": "US",
-      "exchange": "NASDAQ NMS - GLOBAL MARKET",
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MU.png",
-      "web_url": "https://www.micron.com/",
-      "ipo": "1984-06-01",
-      "market_cap_musd": 1027040.3468759333,
-      "shares_outstanding_m": 1131.42,
-      "currency": "USD",
-      "price": 827.42,
-      "change": 25.63,
-      "change_pct": 3.1966,
-      "day_high": 833.12,
-      "day_low": 811.67,
-      "prev_close": 801.79,
-      "pe_ttm": 11.8007,
-      "pb": 7.8202,
-      "eps_ttm": 74.2111,
-      "week52_high": 1255,
-      "week52_low": 221.69,
-      "dividend_yield": 0.0608,
-      "beta": 2.360406,
-      "roe_ttm": 91.77,
-      "revenue_growth_ttm": 256.33
-    },
-    "PAYX": {
-      "ticker": "PAYX",
-      "full_name": "Paychex, Inc.",
-      "industry": "Professional Services",
-      "country": "US",
-      "exchange": "NASDAQ NMS - GLOBAL MARKET",
-      "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/PAYX.png",
-      "web_url": "https://www.paychex.com/",
-      "ipo": "1983-08-26",
-      "market_cap_musd": 38136.186632670055,
-      "shares_outstanding_m": 355.98,
-      "currency": "USD",
-      "price": 108.35,
-      "change": 1.22,
-      "change_pct": 1.1388,
-      "day_high": 108.38,
-      "day_low": 105.94,
-      "prev_close": 107.13,
-      "pe_ttm": 20.9686,
-      "pb": 9.8266,
-      "eps_ttm": 5.0349,
-      "week52_high": 127.98,
-      "week52_low": 85.45,
-      "dividend_yield": 4.29,
-      "beta": 0.72425926,
-      "roe_ttm": 47.11,
-      "revenue_growth_ttm": 13.97
-    },
     "CCL": {
       "ticker": "CCL",
       "full_name": "Carnival Corporation Ltd",
@@ -784,22 +569,22 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CCL.png",
       "web_url": "https://www.carnivalcorp.com",
       "ipo": "1987-07-31",
-      "market_cap_musd": 38563.41715336065,
+      "market_cap_musd": 39450.86097133682,
       "shares_outstanding_m": 1344.61,
       "currency": "USD",
-      "price": 28.89,
-      "change": 0.21,
-      "change_pct": 0.7322,
-      "day_high": 28.93,
-      "day_low": 28.61,
-      "prev_close": 28.68,
-      "pe_ttm": 12.1345,
+      "price": 31.28,
+      "change": 1.94,
+      "change_pct": 6.6121,
+      "day_high": 31.385,
+      "day_low": 29.705,
+      "prev_close": 29.34,
+      "pe_ttm": 12.2931,
       "pb": 2.746,
       "eps_ttm": 2.2762,
       "week52_high": 34.03,
       "week52_low": 21.45,
-      "dividend_yield": 1.6235,
-      "beta": 2.3968976,
+      "dividend_yield": 1.6026,
+      "beta": 2.422917,
       "roe_ttm": 23.91,
       "revenue_growth_ttm": 5.2
     },
@@ -812,22 +597,22 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DRI.png",
       "web_url": "https://www.darden.com",
       "ipo": "1995-05-09",
-      "market_cap_musd": 25805.70657322226,
+      "market_cap_musd": 26193.788605427257,
       "shares_outstanding_m": 113.14,
       "currency": "USD",
-      "price": 230.08,
-      "change": 2,
-      "change_pct": 0.8769,
-      "day_high": 230.32,
-      "day_low": 226.38,
-      "prev_close": 228.08,
-      "pe_ttm": 21.7348,
+      "price": 243.04,
+      "change": 11.53,
+      "change_pct": 4.9803,
+      "day_high": 250.53,
+      "day_low": 237.5325,
+      "prev_close": 231.51,
+      "pe_ttm": 21.8267,
       "pb": 10.476,
       "eps_ttm": 10.24,
       "week52_high": 246.83,
-      "week52_low": 183,
-      "dividend_yield": 2.7322,
-      "beta": 0.58162665,
+      "week52_low": 183.34,
+      "dividend_yield": 2.7207,
+      "beta": 0.57900304,
       "roe_ttm": 55.900000000000006,
       "revenue_growth_ttm": 8.1
     },
@@ -840,22 +625,22 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/STZ.png",
       "web_url": "https://www.cbrands.com/",
       "ipo": "1986-07-07",
-      "market_cap_musd": 23339.049419749626,
+      "market_cap_musd": 22970.145926561778,
       "shares_outstanding_m": 169.22,
       "currency": "USD",
-      "price": 135.91,
-      "change": -2.01,
-      "change_pct": -1.4574,
-      "day_high": 137.24,
-      "day_low": 135.26,
-      "prev_close": 137.92,
-      "pe_ttm": 12.3781,
+      "price": 138.17,
+      "change": 2.43,
+      "change_pct": 1.7902,
+      "day_high": 138.25,
+      "day_low": 134.744,
+      "prev_close": 135.74,
+      "pe_ttm": 12.1292,
       "pb": 3.3591,
       "eps_ttm": 11.1499,
       "week52_high": 168.6,
       "week52_low": 110.6016,
-      "dividend_yield": 2.9742,
-      "beta": 0.31924245,
+      "dividend_yield": 3.0353,
+      "beta": 0.33439562,
       "roe_ttm": 23.580000000000002,
       "revenue_growth_ttm": -4.32
     },
@@ -980,22 +765,22 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950867383596.png",
       "web_url": "https://www.arm.com/",
       "ipo": "2023-09-14",
-      "market_cap_musd": 167390.802612,
+      "market_cap_musd": 182745.292816,
       "shares_outstanding_m": 1068,
       "currency": "USD",
-      "price": 189.12,
-      "change": 18.33,
-      "change_pct": 10.7325,
-      "day_high": 191.1,
-      "day_low": 179.5175,
-      "prev_close": 170.79,
-      "pe_ttm": 173.6464,
+      "price": 188.28,
+      "change": -4.32,
+      "change_pct": -2.243,
+      "day_high": 191.38,
+      "day_low": 185.605,
+      "prev_close": 192.6,
+      "pe_ttm": 178.8363,
       "pb": 19.3893,
       "eps_ttm": 0.8727,
       "week52_high": 452.7,
       "week52_low": 100.02,
       "dividend_yield": null,
-      "beta": 3.8182547,
+      "beta": 3.854374,
       "roe_ttm": 11.08,
       "revenue_growth_ttm": 23.84
     },
@@ -1842,6 +1627,471 @@
   },
   "news": [
     {
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "datetime": 1797606169,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "Iraqi leader visits militia stronghold after ordering fighters to disarm - Reuters",
+      "summary": "Iraqi leader visits militia stronghold after ordering fighters to disarm  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+      "datetime": 1797605744,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "summary": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "datetime": 1797604726,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "datetime": 1797604342,
+      "category": "top news",
+      "related_tickers": [
+        "WMB"
+      ]
+    },
+    {
+      "headline": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "datetime": 1797603668,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "summary": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "datetime": 1797603379,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "Our top 10 things to watch in the stock market Friday",
+      "summary": "Micron shares are falling after earnings didn't check all our boxes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "datetime": 1797602538,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+      "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "datetime": 1797600101,
+      "category": "top news",
+      "related_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
+      "summary": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "datetime": 1797597862,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
+      "summary": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
+      "datetime": 1797597217,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "datetime": 1797595824,
+      "category": "top news",
+      "related_tickers": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "datetime": 1797595201,
+      "category": "business",
+      "related_tickers": [
+        "APD",
+        "AI.PA"
+      ]
+    },
+    {
+      "headline": "In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters",
+      "summary": "In Lebanon, Hezbollah unrest casts shadow over festive season  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
+      "datetime": 1797592810,
+      "category": "business",
+      "related_tickers": [
+        "HTHT"
+      ]
+    },
+    {
+      "headline": "Eight nations discuss shipping security in Berlin - Reuters",
+      "summary": "Eight nations discuss shipping security in Berlin  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+      "datetime": 1797590777,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Iran's economy is under siege, but resisting collapse - Reuters",
+      "summary": "Iran's economy is under siege, but resisting collapse  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+      "datetime": 1797586826,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
+      "summary": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
+      "datetime": 1797581294,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Saudi economy reckons with impact of war as Houthis attack landmark towers - Reuters",
+      "summary": "Saudi economy reckons with impact of war as Houthis attack landmark towers  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
+      "datetime": 1797580930,
+      "category": "business",
+      "related_tickers": [
+        "HTHT"
+      ]
+    },
+    {
+      "headline": "US military says strike killed three in Caribbean - Reuters",
+      "summary": "US military says strike killed three in Caribbean  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+      "datetime": 1797564408,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "China, Sri Lanka agree to strengthen maritime ties - Reuters",
+      "summary": "China, Sri Lanka agree to strengthen maritime ties  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTndUQzlTbk1XMXlvREZtMndSbElvYnlFci1xdU1UYVJYUWJaVmlnNGVnTUlxZHN5YTNyWlJqdW9BMkI3S3pTb2FNMVlRRnczVi14Q0VUQWRpNngyVHpRUUxEZ2ZwWjh5MWN2c1pLaDJETDBkWWtZNWplNjFCSXQ0UF9rMlFpV2lZSVdscjkzRU96SVE4NW1WR2ZB?oc=5",
+      "datetime": 1797559205,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+      "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "datetime": 1797549350,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
+      "summary": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+      "datetime": 1797545373,
+      "category": "business",
+      "related_tickers": [
+        "AEP",
+        "AXP",
+        "AIG",
+        "AMT",
+        "AWK"
+      ]
+    },
+    {
+      "headline": "US in early talks to send oil to China for refining, energy secretary says - Reuters",
+      "summary": "US in early talks to send oil to China for refining, energy secretary says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
+      "datetime": 1797543513,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "DOJ threatens to challenge Epstein files law, backing Trump - Reuters",
+      "summary": "DOJ threatens to challenge Epstein files law, backing Trump  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
+      "datetime": 1797543311,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Micron beats on earnings as revenue more than quadruples",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "datetime": 1797541947,
+      "category": "top news",
+      "related_tickers": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+      "datetime": 1797539824,
+      "category": "top news",
+      "related_tickers": [
+        "AMZN",
+        "KMB"
+      ]
+    },
+    {
+      "headline": "Iran says no serious negotiation process with US underway - Reuters",
+      "summary": "Iran says no serious negotiation process with US underway  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
+      "datetime": 1797538996,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Trump's Board of Peace signs Egypt deal to train new Gaza police force - Reuters",
+      "summary": "Trump's Board of Peace signs Egypt deal to train new Gaza police force  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjNidVRpWnlZV2RaVThzcmNjZHdsaFZveVJ4cDN5ME5vQ1p6aWh2bHcySTBQSjVFWklaX3RZMkdUZi16eEcxVUJweVBYdW1XYVIxLXhyd1VvYzFVWE5GOE1JZ1pXeGZGTmV0ZE5oSUt1ZzhwanluZ0J2dXV2c0pNNTBGamJUWXJyLU4zdXJZYlQ1Q3p1MlEzSE5melZ0ZHRJZWpmZjVfRzRQQkVaTTJWYlplR3ZvZw?oc=5",
+      "datetime": 1797537887,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+      "summary": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "datetime": 1797537695,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran - Reuters",
+      "summary": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnRNVU5JSllxcjBkRG9SaFlGTUpYUFAtaUlMaWllcFBBalVhSWZFWGhqU05jeDZST0c1OE9kVkE2bkVnSWVNNXJZMllFTWlvTHp1NlFtTHJXR2xMNG41OWJCelp3ZEFoc2E2bU9JRjl1MV8yYXdGejhBejc3Rm9ESTF6RmtLZkh0QTlfal9hNGhDc2cyZ2x1NVgtSUJWV3JIN2VwdTJ4M0JpVGZ4RWp2SkZGWU1VVEU?oc=5",
+      "datetime": 1797535764,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Canadian leisure operator Transat flags doubts over its survival, seeks financing - Reuters",
+      "summary": "Canadian leisure operator Transat flags doubts over its survival, seeks financing  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMXNuU3d2bUFkZUVBekU1bnJrYmlQclVkMUF5RzFtRk52QWUtS094d052RzhZbmk3MG83NlNtaVpLa1JydUFxeXNDODVoZzBEVDNOYVhIVndCX0c0OEUtd2s3MFFHX2ZoeEFIMFVtVXMzZ0Q4TDRSQjFLV2FyNlhxclowQU1vb0hkN3ltakk3dWhfeXVmcFVRZnljUHBqck5zSWtXaFFyYnlPNEU1V2hPMUt2Y3huYlZ0dWFCYzk2b2dpOWRsLUE?oc=5",
+      "datetime": 1797535404,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Two Iranians jailed for spying on journalists in UK - Reuters",
+      "summary": "Two Iranians jailed for spying on journalists in UK  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9DeUlYcjJMd3lONzVvSWQ2N3NpWkQtT0FWMWUyTUJhRVNrLVhYVVFSVXdJaFBVaE5PN1lLZ05YdUtZbkxGdUw4Zm12UG05WGNCeUVNWFRqMHctNjZnbExFR3BDdnQ2NldZWDQwYzRIX1IxOWhZU1NEajV3d0RYTVRqWTEyZmt3ZkgyZEJLYlJ3RmE2QXBNOS1TZHJiaHEwa1E?oc=5",
+      "datetime": 1797533526,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+      "summary": "Iran hits at least eight oil tankers in a day, sources say  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+      "datetime": 1797532811,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
+      "summary": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
+      "datetime": 1797532768,
+      "category": "business",
+      "related_tickers": [
+        "HTHT"
+      ]
+    },
+    {
+      "headline": "Trump fires deputy UN envoy after reports of friction at US mission - Reuters",
+      "summary": "Trump fires deputy UN envoy after reports of friction at US mission  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn?oc=5",
+      "datetime": 1797531665,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
+      "summary": "FTSE 100 snaps five-day losing streak as BoE holds rates steady  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5",
+      "datetime": 1797531476,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+      "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "datetime": 1797531000,
+      "category": "business",
+      "related_tickers": [
+        "USB",
+        "VOW3.DE"
+      ]
+    },
+    {
+      "headline": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns - Reuters",
+      "summary": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5",
+      "datetime": 1797530318,
+      "category": "business",
+      "related_tickers": [
+        "SPGI"
+      ]
+    },
+    {
+      "headline": "US House votes to approve Chinese car ban, sends to Trump - Reuters",
+      "summary": "US House votes to approve Chinese car ban, sends to Trump  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
+      "datetime": 1797529660,
+      "category": "business",
+      "related_tickers": [
+        "HTHT"
+      ]
+    },
+    {
+      "headline": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+      "datetime": 1797529486,
+      "category": "top news",
+      "related_tickers": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters",
+      "summary": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5",
+      "datetime": 1797529154,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague - Reuters",
+      "summary": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORnVscmVUYVc0eFVyd3pwNXBnU3BNS29HdUljZ3dlbmpFRDloOGNaV0J6YlVDZks4b21CaDFSaXB5bGJmU3BzUTdGSk9neDlwVlRoZkFIdWJzX3N4SXp5dDVzQ05WZ1lzUXdiVDNFYjFpaXhjbjVsN3NwRjdDbmF1aGotdTJqazFyZk1SQ2k3VjgwelpsTjA3OGcwODNHbUROa1RvQ0VR?oc=5",
+      "datetime": 1797527705,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "US appeals court overturns $525 million patent verdict against Amazon - Reuters",
+      "summary": "US appeals court overturns $525 million patent verdict against Amazon  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
+      "datetime": 1797527275,
+      "category": "business",
+      "related_tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "datetime": 1797523702,
+      "category": "business",
+      "related_tickers": [
+        "USB"
+      ]
+    },
+    {
+      "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "datetime": 1797523478,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "We're adding to our position in a consumer stock that's out of favor",
+      "summary": "The purchase will help us lower our cost basis in one of our newer stocks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
+      "datetime": 1797523464,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "datetime": 1797522036,
+      "category": "top news",
+      "related_tickers": [
+        "CRL",
+        "SCHW"
+      ]
+    },
+    {
+      "headline": "US import prices unexpectedly rise in November - Reuters",
+      "summary": "US import prices unexpectedly rise in November  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRyVXJUdURyVmtMTUhldWtucy1EN2hRQ1FZS1RvUGVhNXBNU1pGQ1ZfM250eElkcmMxRjBBNGtwUVBBZlJoRGVlUGxpM0VRUHRXZEhMRkdoZUxaWWlmaFhQcV8tV0pVOWtWSDJYeWc2ZzBtTlFzV0xEYU1IMTJiV2dkelBLV244ZllucGZCWHRnR1hF?oc=5",
+      "datetime": 1797518824,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
       "headline": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
       "summary": "While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.",
       "source": "CNBC",
@@ -1853,16 +2103,13 @@
       ]
     },
     {
-      "headline": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project - Reuters",
-      "summary": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project  Reuters",
+      "headline": "US single-family housing starts dive to 6-1/2-year low in November - Reuters",
+      "summary": "US single-family housing starts dive to 6-1/2-year low in November  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
-      "datetime": 1797518350,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0I1SzduYnRmei1BS0VtRzlUMnBrN0lVVWtocTdiSFptLVVpellDOW5uM1VxcFhRdU10b0txUFlMeC1mNktibl9mQ3dkVkVialZCNDVyclBtMFcybi15STk4WUN0QTZTNlhXQk5sdEZKRnRKZV9VN3RyM1ZHV2RQN19qMWNlM09MY0F6dkZRYmxWLVdNaUlGT1BzTEJwNENzNHRobTM3eDY3RWxDR24xTzNn?oc=5",
+      "datetime": 1797518368,
       "category": "business",
-      "related_tickers": [
-        "TTE.PA",
-        "TTE"
-      ]
+      "related_tickers": []
     },
     {
       "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -1877,13 +2124,27 @@
       ]
     },
     {
-      "headline": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters",
-      "summary": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't  Reuters",
+      "headline": "West Bank paramedics risk their lives trying to save others as settler violence rises - Reuters",
+      "summary": "West Bank paramedics risk their lives trying to save others as settler violence rises  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5",
-      "datetime": 1797516812,
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3czNlBTSEhEMFRTZGYyLVVnTm1rMGhPcmxhTjhOWl9YVzVGb1FES0N6cGhwSmNEUGRDVjhsRmlKX3ROS0FqYS1GRVItUVlnbENsSm0xdl9SWEtRRUVzX3BWNVBJSHkzYWluSWZUcW9ScDNFTFpGX2d5bk9kNFJkUWhWdENDdmZ5WDBPeGpmRDVhWURHNmQ4ZjBDSG9pZjVWSklVQmVrV2ZuR3pLSzRqakFwYWRTOUkyNDVoZ2o1WWxCVUlOWWE4eWRNOHp3Zw?oc=5",
+      "datetime": 1797517769,
       "category": "business",
-      "related_tickers": []
+      "related_tickers": [
+        "BAC",
+        "WST"
+      ]
+    },
+    {
+      "headline": "Philippine Senate convicts VP Duterte, disqualifies her from future office - Reuters",
+      "summary": "Philippine Senate convicts VP Duterte, disqualifies her from future office  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0ExbXlrMTdMNmZkWFZra09HZklTOHRCTlpiTHA5Y0s1bWNHbHhSTDFqN0NpTE5Obm5zX0ctRV8ycFVZbDlXQ2w1NnNndGJ0Z0xIZjFhUU1XUEVFdHc3SW9HS1ZHZFFxLXI0RTJIc1U0elhBTUpILUlNeEZJVUloZzJZVXFIcThuVXAtQVZoUlczV05SNElLWTlRR1pyQjliRnNFemZsQzM2VGRvcHlRaWptaGVLWE9qZXB1V1JiMzM?oc=5",
+      "datetime": 1797517676,
+      "category": "business",
+      "related_tickers": [
+        "PM"
+      ]
     },
     {
       "headline": "Jim Cramer's top 10 things to watch in the stock market Thursday",
@@ -1895,11 +2156,20 @@
       "related_tickers": []
     },
     {
-      "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-      "summary": "Oil prices extend gains as Middle East tanker attacks fan supply concerns  Reuters",
+      "headline": "Coal demand to set new record on war-driven gas rally: IEA",
+      "summary": "Coal demand to hit a record 8.9B tonnes in 2026 despite declines, driven by war-linked gas price spikes and power-sector shifts.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/coal-use-to-hit-new-record-on-war-driven-gas-rally-iea-says",
+      "datetime": 1797514594,
+      "category": "top news",
+      "related_tickers": []
+    },
+    {
+      "headline": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
+      "summary": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "datetime": 1797514096,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
+      "datetime": 1797513368,
       "category": "business",
       "related_tickers": []
     },
@@ -1913,6 +2183,44 @@
       "related_tickers": [
         "HTHT"
       ]
+    },
+    {
+      "headline": "Iraqi forces seize 181 drones on outskirts of Baghdad - Reuters",
+      "summary": "Iraqi forces seize 181 drones on outskirts of Baghdad  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc3RGdTFBS0ZmSENrelVoWHJ4YjhIN1h3dDFKTzZEY2RLWDdpN0JrRjRzVEVoZHpBcUVpUjgxSmVRdDI3aGJvVUNVbzJqTHZ2UVJwTEc1RnVRTjJJSUhEX29Tb2xXT1hQWmt2dm9ZMFdzSFlINDJmZTVnZU5RNy1YN2dyaUx2eDloX2NWTWxObHdLLW83VFZYV3F0OTVZZWUzVVNv?oc=5",
+      "datetime": 1797511966,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "Sterling falls as Bank of England unexpectedly holds rates steady - Reuters",
+      "summary": "Sterling falls as Bank of England unexpectedly holds rates steady  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3RJcF84ZE5kX2Qxb0hXNmFSRzdDMUhtOFVySkdQeVNhQXRLTDFLX1JYVWE4SDdMN1dIZ0VPMDVZUGZoTmNmSE1qNVJNWDFfMnlBZ2VnMHhsemxKNnAyako2WDl5ZHQ1U1QtS193X3BublBVV2U4TjAzeFRMc2VHNW1Sc0Y2Y0Z1S3luTXNFVWZQd25sNXBJc0pIUG5JMEVCTENOVEdBeXdudldD?oc=5",
+      "datetime": 1797511724,
+      "category": "business",
+      "related_tickers": [
+        "BAC"
+      ]
+    },
+    {
+      "headline": "UN human rights chief warns of humanitarian catastrophe in Yemen's besieged Taiz - Reuters",
+      "summary": "UN human rights chief warns of humanitarian catastrophe in Yemen's besieged Taiz  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc1RWRXNvWmdyTVF0Nk1tNUZ3a1d3VEJ2RFRNRkI3eUV2WFJ1WU14WWExb25wN3FxZ3BQVXhYS3F2dTFGVW85UGZEbmJ0Z1pwTGdYbmhnbDhsNGc5X3VHUUcyWnA3YjQydm1walVxSGNOZGRFM1Q5eUptNkRzdWxxTXpGUmxMaThtNF9Wc2lJX2o1RmFhdk9xUnQ2Yk1EcTRZaUctaW1pR1hpTGNZU0lqMkFaZjg1aGNjMldzNHRXTU9UNTktRFE?oc=5",
+      "datetime": 1797509809,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
+      "headline": "South African rand steady near yearly low as markets assess producer inflation - Reuters",
+      "summary": "South African rand steady near yearly low as markets assess producer inflation  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHJ6U181a2xvbDkycklKQ0ZTaWlsZk1ZMEZ5ZzItZF9QTjlHeWZPWGpMTHVidnp3Y3ZaU2ZtYm5ibkpOeUVidTd0UjZSbzEtTWo1a3BZM0trV25lY3lFZWxGLW9hVllvamFlaW16MTRwRWh4Xy1UdEQ0WXJfN0VBcHE0eGhnMGFiX3NxUUtTb0ZaMlFzSmVJcmdxNk1KLWhoN285VGI4WQ?oc=5",
+      "datetime": 1797509317,
+      "category": "business",
+      "related_tickers": []
     },
     {
       "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
@@ -1947,15 +2255,22 @@
       "related_tickers": []
     },
     {
-      "headline": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
-      "summary": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase  Reuters",
+      "headline": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire - Reuters",
+      "summary": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
-      "datetime": 1797508785,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw?oc=5",
+      "datetime": 1797508396,
       "category": "business",
-      "related_tickers": [
-        "HTHT"
-      ]
+      "related_tickers": []
+    },
+    {
+      "headline": "Lukashenko tells US: ask Putin if you want Ukraine to export grain via Belarus - Reuters",
+      "summary": "Lukashenko tells US: ask Putin if you want Ukraine to export grain via Belarus  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGk4dW9RemZBTjdqc2tKdDdHNUdhVjhnYXZCckdVUFNnR2JPdHJTYXlNbE9DM1E2RDh2TXg4ejJqZVVQT3o4V2ctSlZYV09ESWd5QWdjem9tWWVPZVFZUUQxcDlHUWhJMjYtMVNlRUh1eDZHN0hLQ19ZOFlRZm9GalJOS2E3N2NCa0x6MzZDUU52akNValVyNmVSM2ZuZEVteGgxblV3dEgtZ1FsNWJBNHZMSjVuR3RxMEF1bkppNms?oc=5",
+      "datetime": 1797508389,
+      "category": "business",
+      "related_tickers": []
     },
     {
       "headline": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan - Reuters",
@@ -2004,35 +2319,6 @@
       ]
     },
     {
-      "headline": "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
-      "summary": "US House rejects defense policy bill, raising concern it may fail for the first time  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUhxUVB0Snd2S2FWYk9wYTBnS1BrTWhRQkNhbW94OUN2NGJDWkwwWGdHRm9NV3U2YkhSeWg4ZWlleTMyRHJOOV9WclVZN1RNZkx0Ym9zakNJOEthY3d1Mng5U2V1NUE2QlRSZktXNzBwQ2o5LTg2ZFkwaUtOSUZISktVR3NkV0NGQWNjWmxZX0VHZ2hybFBWTUMwUzJhSGhwQ0NsRmpoWTJUQjgxczBPQ3ROSXU?oc=5",
-      "datetime": 1797504775,
-      "category": "business",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "US set to ban Chinese cars despite fears it will backfire - Reuters",
-      "summary": "US set to ban Chinese cars despite fears it will backfire  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
-      "datetime": 1797504193,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
-      "summary": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
-      "datetime": 1797503770,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
       "headline": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
       "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
       "source": "CNBC",
@@ -2051,6 +2337,15 @@
       "related_tickers": []
     },
     {
+      "headline": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+      "summary": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
+      "datetime": 1797503100,
+      "category": "business",
+      "related_tickers": []
+    },
+    {
       "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
       "summary": "Indian shares end flat as higher crude, Fed rate hike worries weigh  Reuters",
       "source": "Reuters",
@@ -2058,6 +2353,17 @@
       "datetime": 1797502978,
       "category": "business",
       "related_tickers": []
+    },
+    {
+      "headline": "Israeli PM Eisenkot to meet Trump on December 22, his office says - Reuters",
+      "summary": "Israeli PM Eisenkot to meet Trump on December 22, his office says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
+      "datetime": 1797502533,
+      "category": "business",
+      "related_tickers": [
+        "PM"
+      ]
     },
     {
       "headline": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv - Reuters",
@@ -2069,11 +2375,22 @@
       "related_tickers": []
     },
     {
-      "headline": "Indian rupee edges down, volatility expectations dampen - Reuters",
-      "summary": "Indian rupee edges down, volatility expectations dampen  Reuters",
+      "headline": "India's Punjab National Bank approves $1.09 billion fundraise - Reuters",
+      "summary": "India's Punjab National Bank approves $1.09 billion fundraise  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5",
-      "datetime": 1797502025,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEpDLXpFdThMVW9ZeU44Y2tWcUR6Y0d3dHMxeEFjelJQOXNScm1vVzJvMkZMVUU5QUNtMThVM24tWXZiLWdKTHp1WEVvSXB1dXU0V3cyX3RFYkJIamZKS3dlWnk4S0lYQXo4dWpKNXhncDc2QnZVR3A2Q3doV3l3bVMta3BMUG9qT1FIcmNCbGRRWmRYRno1dVlpNndLR2tXWG56X215R3hQZw?oc=5",
+      "datetime": 1797502166,
+      "category": "business",
+      "related_tickers": [
+        "BAC"
+      ]
+    },
+    {
+      "headline": "Iraq dismisses head of state oil marketer SOMO, appoints replacement - Reuters",
+      "summary": "Iraq dismisses head of state oil marketer SOMO, appoints replacement  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFFkaEZBZTZKN25heXQ4M1ZYRUpUZU9PSEMxVDBQLVgwSXE1cHBoRThIR2ZwV2laNHpmM0pnamZkTWM2MDhHM2Zrdl8wSFdoQ0puMUd5MXdsUEh4QkJkalFVa3FEbUMzcjR1R200M3RVNVFYVUE4Y1k5cFBvMFRWZHJMT2VzYVVkSzFpRWhJUEhwNHUxbDJ5YXUxaXFRMHhISGlNSk5YZldBa1V5X3l2Z09RVDJ6ZjExTUE?oc=5",
+      "datetime": 1797499603,
       "category": "business",
       "related_tickers": []
     },
@@ -2085,6 +2402,17 @@
       "datetime": 1797498961,
       "category": "business",
       "related_tickers": []
+    },
+    {
+      "headline": "Philippine VP Duterte set to be convicted in impeachment trial - Reuters",
+      "summary": "Philippine VP Duterte set to be convicted in impeachment trial  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjByVW1vNjFzR09NZWZsRnNOemVVazV2TGlFRWN1SDE5YTFGQzFMLVdMZHU2cHV1QTZDdDF1NlNCOHgtbkE3VjhlcTFCWHd0MjZZM3lrd21CVTZsWHNia2RLWGhvdzcxTmYtWURmTkRiMlMzbHNpalFva1BjYnY4ckIwbkFaM0UzSVFxaHNSVjhSZzZjVGh4YTh3T1BDZEY4MVFFajhfR2k5d3JvR2xOQw?oc=5",
+      "datetime": 1797498234,
+      "category": "business",
+      "related_tickers": [
+        "PM"
+      ]
     },
     {
       "headline": "China hints at potential foreign subsidy probes against EU firms - Reuters",
@@ -2105,11 +2433,22 @@
       "related_tickers": []
     },
     {
-      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-      "summary": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain  Reuters",
+      "headline": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
+      "summary": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-      "datetime": 1797492186,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+      "datetime": 1797495721,
+      "category": "business",
+      "related_tickers": [
+        "HTHT"
+      ]
+    },
+    {
+      "headline": "London police to scan faces in tourist hotspot in search of wanted criminals - Reuters",
+      "summary": "London police to scan faces in tourist hotspot in search of wanted criminals  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3BnZV85M3dsNV9tT2JzSWVPVTE5VmRJVXQ2Wi0wb1VrU2lxQmMzR19DRlFhNE90MkpNUFVkOEZrdjFZeVo0X0prRXZVS3ZEblZpMHZob0kwZldLcjJETnc4Q0hQRXBvY2I2NGhxT0FLUkEwZ3RqVHZTemg2VlEzTERzS3QtSlY1ZzdMdm5LU2xCbmg1SDRsR2ZOa05jWXJOQUhWM1d2MFZmbjQtSmc?oc=5",
+      "datetime": 1797490809,
       "category": "business",
       "related_tickers": []
     },
@@ -2132,25 +2471,48 @@
       "related_tickers": []
     },
     {
-      "headline": "Israel approves the advancement of new settlement plans in occupied West Bank - Reuters",
-      "summary": "Israel approves the advancement of new settlement plans in occupied West Bank  Reuters",
+      "headline": "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+      "summary": "US House rejects defense policy bill, raising concern it may fail for the first time  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmVKQWcxSE15aGFuLTFpTkpwRUtBMjdCeTBUY3A2YUdzRVdUNkpVNjVjaEtNRXcxdWtBUTRZcHlsekxlMHNmeVJBQUl0SlRXME1UVzZ0OGV1V1daOW0teGlYNEE2ZEEtaUNnX3ktOUVMS1BoOWl2bXFadmtEUWNsLTFzSkNreUZKRHRpMTc1UTdiYnlIWE1Kakg3VWhjSFdndG9sSC1hNzhWOFY1Uml5T3kxRW9SYWtVYmthWVpn?oc=5",
-      "datetime": 1797480495,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUhxUVB0Snd2S2FWYk9wYTBnS1BrTWhRQkNhbW94OUN2NGJDWkwwWGdHRm9NV3U2YkhSeWg4ZWlleTMyRHJOOV9WclVZN1RNZkx0Ym9zakNJOEthY3d1Mng5U2V1NUE2QlRSZktXNzBwQ2o5LTg2ZFkwaUtOSUZISktVR3NkV0NGQWNjWmxZX0VHZ2hybFBWTUMwUzJhSGhwQ0NsRmpoWTJUQjgxczBPQ3ROSXU?oc=5",
+      "datetime": 1797481578,
       "category": "business",
       "related_tickers": [
-        "BAC",
-        "WST"
+        "HTHT"
       ]
     },
     {
-      "headline": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
-      "summary": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say  Reuters",
+      "headline": "Indian IT stocks set for biggest quarterly outperformance since 2000: Will Accenture results sustain rally?",
+      "summary": "The sharp divergence comes amid uncertainty over global technology spending, subdued earnings expectations and growing concerns about valuations and competition",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test",
+      "datetime": 1797481207,
+      "category": "top news",
+      "related_tickers": [
+        "ACN",
+        "IT"
+      ]
+    },
+    {
+      "headline": "Indian rupee edges down, volatility expectations dampen - Reuters",
+      "summary": "Indian rupee edges down, volatility expectations dampen  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-      "datetime": 1797480437,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5",
+      "datetime": 1797475380,
       "category": "business",
       "related_tickers": []
+    },
+    {
+      "headline": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project - Reuters",
+      "summary": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
+      "datetime": 1797474840,
+      "category": "business",
+      "related_tickers": [
+        "TTE.PA",
+        "TTE"
+      ]
     },
     {
       "headline": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
@@ -2163,6 +2525,15 @@
         "TXN",
         "TPL"
       ]
+    },
+    {
+      "headline": "US set to ban Chinese cars despite fears it will backfire - Reuters",
+      "summary": "US set to ban Chinese cars despite fears it will backfire  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+      "datetime": 1797465540,
+      "category": "business",
+      "related_tickers": []
     },
     {
       "headline": "Senate passes bill banning Chinese automakers in U.S.",
@@ -2254,600 +2625,6 @@
       "datetime": 1797458497,
       "category": "business",
       "related_tickers": []
-    },
-    {
-      "headline": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters",
-      "summary": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzFNX2g0Njg0SXpnS1dQVno0ZU5uSmZfeHdLRDhCZ09KOE1QNlRWcXZaWVNONHptRG5GcUxHV29haWxyVnRFMHBvSGg5RUFUZkNldzFSUkdTdG5OTkhSbWhMODEtTlh2RjhKWUJlV2hwTVZqQmxQUVJ0OV9nOHNMY2xDa2ZEemxjb2U0NFpyVk9scjlnYzNueHNHa21KdVhwRE1BY18yai01bkNqSmlYVDdIbHlVZ1BOUWdJcGtPLXpWamdNR2t5elRR?oc=5",
-      "datetime": 1797457063,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "datetime": 1797456568,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
-      "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "datetime": 1797455162,
-      "category": "top news",
-      "related_tickers": [
-        "CRL",
-        "SCHW"
-      ]
-    },
-    {
-      "headline": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-      "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-      "datetime": 1797454535,
-      "category": "top news",
-      "related_tickers": [
-        "LYV",
-        "LI"
-      ]
-    },
-    {
-      "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-      "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-      "datetime": 1797453773,
-      "category": "top news",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
-      "datetime": 1797452616,
-      "category": "top news",
-      "related_tickers": [
-        "CRM"
-      ]
-    },
-    {
-      "headline": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
-      "summary": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-      "datetime": 1797452154,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran - Reuters",
-      "summary": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzJmSEc0amZ3Q0RwMlN3QnJoZmpJb2g4cnUxZGhVZTdRNGgwMGR6eGJOZ1Q4YWZ3QkY3ZkMtZjdsejIybVJuam5ZNGhYcGpHN1hJVkRFb1UxTE1uNHVuMkZzVU9DM3FlSWxQczNoMFM2YW5hYlhKZzZYcUp2SnlKaWduRExZOVR4eVJ2RUZWZVRpZkEtSDc1T1lKeFhmbzRWM1JMOFRLX0tpT1otbDJGdXVNUzdZZmxsOFNkd0doTy1KbnM?oc=5",
-      "datetime": 1797451381,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
-      "summary": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-      "datetime": 1797450875,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "India coal mine blast toll rises to 18, hopes of survivors fade - Reuters",
-      "summary": "India coal mine blast toll rises to 18, hopes of survivors fade  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-      "datetime": 1797450223,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-      "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-      "datetime": 1797450034,
-      "category": "top news",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "A massive trade just happened in Anthropic. Watch Options Action live",
-      "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-      "datetime": 1797449336,
-      "category": "top news",
-      "related_tickers": [
-        "A"
-      ]
-    },
-    {
-      "headline": "Top US Senate Republican sees no path for Iran war restrictions in funding talks - Reuters",
-      "summary": "Top US Senate Republican sees no path for Iran war restrictions in funding talks  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGd5ek15ZUM4aXFUbGhINmdlZ24wZm0tSC1JX1lKSjBKckgtT0VwTkxrSURXZkZhOVVvWGNVSFZuTXpNWDhCR1F1UXczYWh2Nl9CNHNLdlI2TW1uMmxOc255VGNOUF9qT3c1SHNCQnYzZHZlRUVnWW9QQ2lmTFZLY1pzUGFUbUJFMjZIZ1d4REoxQXB3TUpFdk1BT2lyYllxVWtibTBRV0dRZE5nanE1azdXclEzZw?oc=5",
-      "datetime": 1797447987,
-      "category": "business",
-      "related_tickers": [
-        "RSG"
-      ]
-    },
-    {
-      "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests - Reuters",
-      "summary": "Incoming House Speaker Jeffries backs mandatory AI safety tests  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
-      "datetime": 1797447879,
-      "category": "business",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports - Reuters",
-      "summary": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5",
-      "datetime": 1797446863,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Departing UN chief Guterres blames big powers for war-ridden world - Reuters",
-      "summary": "Departing UN chief Guterres blames big powers for war-ridden world  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5",
-      "datetime": 1797446592,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "US seeks to revive Syria-Israel talks after change of Israeli government - Reuters",
-      "summary": "US seeks to revive Syria-Israel talks after change of Israeli government  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzFZWGJHZkxHdHloRmFxbGZFMF9DaDdxU1lvVGJ1RHJPbFR3SXduRlRRR2N3cTJFRHh0VER5NkdEVmFSaEJRdy1pX25hMG1COXZORktWMlkxUmJDUzl5RWFISG9fTko3YjNoNTI3Wk1McXdUUEdBT1hVZHhzMTNDWlNYVy1XV0x6YXp6d2pzaU5ILTBwVndDY25YYjdUYXNKeXIzNXlTMEw4M0hnY0tILUZYRTBsMEREZkZZTg?oc=5",
-      "datetime": 1797446151,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "datetime": 1797445716,
-      "category": "business",
-      "related_tickers": [
-        "COF",
-        "JPM",
-        "MS"
-      ]
-    },
-    {
-      "headline": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management' - Reuters",
-      "summary": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
-      "datetime": 1797445587,
-      "category": "business",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
-      "summary": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
-      "datetime": 1797445454,
-      "category": "business",
-      "related_tickers": [
-        "RSG"
-      ]
-    },
-    {
-      "headline": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-      "summary": "Clinical psychologist Sabrina Romanoff shares phrases for handling unsolicited advice, unfair comparisons and claims on your time during the holiday season.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-      "datetime": 1797444901,
-      "category": "top news",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "Pope Leo tells Israeli president of his concern for Gaza and West Bank - Reuters",
-      "summary": "Pope Leo tells Israeli president of his concern for Gaza and West Bank  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXR1cDctMFVOX2REYW43Ukh2R1I4RnNfZ0Q1djZBOExPaWduWEM3dHd1QW9xVDFiTDVmNXp6aUQ0dEN6QkhIVlRVN3UwWTRfeWVjNHlkcHktZ0dZMjNfUk42N2hNM1BFSDJRWDZVdERidHd3Y1FkTU55YVlmYjN6MENNcjVKWWpPRnBCZk1uMGZkZjZidlZDQS1Idjc0dGtfQ3Jlb0Nsb0hzTm5BYlc5bEFJVQ?oc=5",
-      "datetime": 1797444746,
-      "category": "business",
-      "related_tickers": [
-        "BAC",
-        "WST"
-      ]
-    },
-    {
-      "headline": "Cuba to pardon 709 prisoners before Christmas - Reuters",
-      "summary": "Cuba to pardon 709 prisoners before Christmas  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0dRTWNJM0xZeGdZR1NlM3BWVjJ3U0hTb2FhNjRZYkJ5a3hBbEFJRHFKRkF1Y0hzN0F6a3JlZzl4SnRqV0FuYTN4aGh4LWMzUm5xUFdkWHhxVFdkNHB0UWczM0lCUXhMZnZmMHB5SEJlMU9QbzZabDdVVFpOWnJnMjlEbHAtTTkyR2c3VUhaZU5sNVVhWkJNaQ?oc=5",
-      "datetime": 1797443983,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "We're buying more of this high-quality stock as its sell-off continues",
-      "summary": "In effect, we're getting that quarter's good news for free with today's purchase.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
-      "datetime": 1797443933,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book - Reuters",
-      "summary": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHRmWjZ2NmVySm9HazNTWWdqdXJoWlVzb3RHR0hTYWlJOFRMSzE2UmxwSXhVOUdndW9kOE5jLTV6MDhTSjBNUGJDVjZrUVRQR2ltTHRPQklBVk5QUHZ6SG84OXdWQXNVSXFqUjVQaEZfWnVxSmxvU2VEOWtWOURzRE96S0d2d1doeTNKdGlDdU1uS0dQV2JjT3QycFdmenZOT3EyeGNGR2tkMktXNzhZRnBUOHJqUUJCQm9GdDVqUVRsZEZHdUpV?oc=5",
-      "datetime": 1797443425,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "UN Security Council meets in last-ditch effort to break deadlock over UN chief - Reuters",
-      "summary": "UN Security Council meets in last-ditch effort to break deadlock over UN chief  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW0wTXRBZzNmNVJWMGZtbXBpb1pGYnJWamR2WHUzZVVRMGNpczZ0RU5aVUhFNzhSOXJjWVBPSER4cTY1MzRVTGMxdHB5QVVoRy1pSjNSUVVfc2VYMnJPb1g2d2FYRjd0YUNIcGRqbHpCeWhDV2V6M2t6RTIwRmdwb0F3NE5tOTRGbGtJVnM5T1N1TGdiSHRhYUJQRm5FSTRrTXpFVzFSN2VHYi1DRHRFSEFsUDJoVDFr?oc=5",
-      "datetime": 1797443351,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Dominica heads to polls as Skerrit looks to extend 22-year premiership - Reuters",
-      "summary": "Dominica heads to polls as Skerrit looks to extend 22-year premiership  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT181T2ZsZ1NydHFPVUhKYzdJMzNQTWZKVHYzZEpvU0l5LW53cFU0aEFSbHZubFJoeG9ublQxX09yTUktck4tNUNDSHdOZEhhUzVNRVRibEpQSmlqWlNvc0lXUm1kU2cxMi00YzhUeTNERERSX1hmRzVTVk94OXluV3lNMll6RkxDbnVObE95UWZOVUh5b0FiQkVDdElvQzdvSzhuaUx4Rk9nbzdqeFR0MHlB?oc=5",
-      "datetime": 1797442963,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient - Reuters",
-      "summary": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-      "datetime": 1797442271,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
-      "summary": "Successful communicators approach conflict by putting themselves and the other person on the same side of the table against the problem, says Melody Wilding.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/phrase-tense-conversations-at-work.html",
-      "datetime": 1797440701,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
-      "summary": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
-      "datetime": 1797440417,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-      "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-      "datetime": 1797440401,
-      "category": "business",
-      "related_tickers": [
-        "APD",
-        "AEP",
-        "AXP",
-        "AIG",
-        "AMT"
-      ]
-    },
-    {
-      "headline": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case - Reuters",
-      "summary": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5",
-      "datetime": 1797439289,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Cuba says no talks happening with US even as Trump administration ramps up pressure - Reuters",
-      "summary": "Cuba says no talks happening with US even as Trump administration ramps up pressure  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjZ1SkxDLXlicVNldGNCV1hYOVZMeVk4YVp6TXA5Uzh0amQ1MWNTMkc2WnJOUGxlYmFtT1ZjNy1ES3ZNS281SEpSZnlQazFSSi1qNGNqSFNFcVpkY3NWVk0tWnB6VWN4WVE3d3hDMzRCdl9YWDhMSFlESXBZMHlYd3gzemdYbmwxRjRCTkdKb2Zpbkc1ZUl3MlZJSmh0UWRBdnJTVXd0LXExcGVTNkU0RmYwdl9sNU1XN0pEb3V0cmx4Y2hiZDRpS19Wbw?oc=5",
-      "datetime": 1797438943,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
-      "datetime": 1797438465,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-      "summary": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-      "datetime": 1797437133,
-      "category": "business",
-      "related_tickers": [
-        "F",
-        "USB"
-      ]
-    },
-    {
-      "headline": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-      "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-      "datetime": 1797437035,
-      "category": "business",
-      "related_tickers": [
-        "UHS"
-      ]
-    },
-    {
-      "headline": "Rahul Gandhi vows support to Indian tribal groups after protesters storm state legislature - Reuters",
-      "summary": "Rahul Gandhi vows support to Indian tribal groups after protesters storm state legislature  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVW83T1hpcEVrRXVZY2dqSmp3TEItRWR6M2EtM1JFZDBzSy11Yk5kLTFHN29uZU1RZ250cU14Y1V3bTJzLWNUZVRmV1AtWHMzTnREbWY5Uk9VaFZfRmRyeF9QVUJqd2lhdHVJYWNaa1lUb0RKQXpYRnhxa2hDbmFxSGhyd2xycHZvUkY0TjVKdHdwMWZnckNmS2FNTDBkVTNLZ29mRWhlcDZHVmNIdmF4ZWJReEtTVzV1NE96NVhwdDU?oc=5",
-      "datetime": 1797436888,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Saudi wealth fund PIF combines EA, Savvy to create video game giant - Reuters",
-      "summary": "Saudi wealth fund PIF combines EA, Savvy to create video game giant  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURiUTh2d1JmQUNnZnVwaEstUGV5dDRtVEM1UGlJeDRZd3Y1N09MdHEyUFRXUTZmT1hIS3JaMDlBLUtkV1o1QmFLMVcxSE10OWp4ZWdDajFzX0lkaUItWUt3azJSTWlqV3F3ME92VGIxSUxCR284bm05dzlGSkJmM2tXRzhRTXliYzJiYmhMMFFfRFV6MTBSa3FfakxKODhKenpXRHJ0cF80QzlBd2dWbjZpVnFIV2dU?oc=5",
-      "datetime": 1797435191,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Mexico's strengthening Brazil, Canada ties won't replace US trade relationship - Reuters",
-      "summary": "Mexico's strengthening Brazil, Canada ties won't replace US trade relationship  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeklMcmloN3dvUGVvU3daYzVPZWh5alV3bG56UW1GQzR2TW9RTXVCQXNNamY0bFN6RFJVbUhBR3c1VENOaGFtVUVRNlhrY25DM2xqbzJocHF4NzVnX01GdUNKX1dzaXhqU2FiNGFJUjk3QXQ0RWloX1I4Tzc5dlJ6Rk51OWgwYmlTYVBnazNLcWxxNEdjUEFocHpaZkx6dTRib2JYU25OLTVPYmktaU1hWVNVMGlKQUh5?oc=5",
-      "datetime": 1797435135,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
-      "summary": "The WNBA is searching for a new commissioner. Five-time MVP A'ja Wilson has some ideas.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
-      "datetime": 1797434880,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "How India is racing to reach workers trapped in a coal mine - Reuters",
-      "summary": "How India is racing to reach workers trapped in a coal mine  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGx4bDkzTmczV0w1RGJKaF9sVllHcFZqamkteUs1VC1rWENXenlTSFZpdmwxTWZQM0xON1JKcFJrc2xSZ2lGdk5RSVlmblQzV2xxdkZRZUlON0JSWlB4cW5Wbk5XN2lGTm9NbmxTaXhuaTVnRzBHSmhnSHZLRXNJMHNSQkZFUlJ4SnJVdjJlN2p2Z1UxQkFfQkF6eGdmaDBmZElhMWdLVzZsQQ?oc=5",
-      "datetime": 1797434503,
-      "category": "business",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-      "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-      "datetime": 1797434425,
-      "category": "top news",
-      "related_tickers": [
-        "TXN",
-        "TPL"
-      ]
-    },
-    {
-      "headline": "US homebuilder sentiment falls to 15-year low in December - Reuters",
-      "summary": "US homebuilder sentiment falls to 15-year low in December  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWndUbE9pbkMwX0JnS1d1ckNOcEdDT2FaVkZGeHZjcU56ZlRYV0EzZk9uczBmd2xsSEFzNGJMU0JpUWI3c2dlWjJQNmRldjJ3TDlRVU16cFdhMlE5QjgyWFB5c3dfSldvOHZiMlVlUzllQ1YyOVdLOVlHMFFKc28tYjRXbnhyWldMVkdkejc4MUtpbXQ2SEdnNnJFQ0Q?oc=5",
-      "datetime": 1797433616,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Apple announces $8.5 billion deal with Micron for memory",
-      "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "datetime": 1797431306,
-      "category": "top news",
-      "related_tickers": [
-        "AAPL",
-        "MU"
-      ]
-    },
-    {
-      "headline": "US lawmakers set to vote on landmark aviation safety legislation - Reuters",
-      "summary": "US lawmakers set to vote on landmark aviation safety legislation  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5",
-      "datetime": 1797431270,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-      "summary": "Futures are largely in the green this morning. Will it hold? Will we finally see some conviction?",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "datetime": 1797429980,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-      "summary": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-      "datetime": 1797429601,
-      "category": "business",
-      "related_tickers": [
-        "APD",
-        "AEP",
-        "AXP",
-        "AIG",
-        "AMT"
-      ]
-    },
-    {
-      "headline": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
-      "summary": "Gulf equities fall on hawkish Fed signals, Houthi clashes  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
-      "datetime": 1797426360,
-      "category": "business",
-      "related_tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "datetime": 1797426001,
-      "category": "top news",
-      "related_tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "headline": "Poland plans bomb shelter construction drive amid fears of Russian attack - Reuters",
-      "summary": "Poland plans bomb shelter construction drive amid fears of Russian attack  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTRzQkdpbVZJQTRGN1JlQnk1amNGZFJkX3pxQWlzOWpHdlh3Z3BNNkdBdlNhMC1GUW0zNjJqclpEUDFOdW1ESlYwN1BkTloyVXdwYWhoTDRab1B2bHV3NGRVV0t6Tnd0Wk9UYTBlRTNSMkVHdHpBY2JSajZrMmVWNjF5YkwzTGoyNXhNNnJWNXdVM2k3YWFvZC1iRVFNV3V1T0laZ3psUzdBUlU0RkU2b2xn?oc=5",
-      "datetime": 1797425983,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
-      "summary": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5",
-      "datetime": 1797425772,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Four state attorneys general sue leading AI companies over safety concerns",
-      "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "datetime": 1797423932,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-      "summary": "Rory McIlroy will team up with golf course architect Gil Hanse to design a new championship course for the 2031 Ryder Cup at Camiral on Spain's Costa Brava.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
-      "datetime": 1797423901,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
-      "summary": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-      "datetime": 1797423323,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Spanish police find 100 kg of cocaine hidden in fake onions - Reuters",
-      "summary": "Spanish police find 100 kg of cocaine hidden in fake onions  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdktyLU1UekItUXRqT2FRNlJRU3RaNlJnVWl6d2dHZnNsdjl2UEIyUUt4UVFUZ3EtdVpIRnVjbXk5anBRcGk4NHJpVWhtTXNUcVdtZ0dfTzB5dkMtVnFBY0luSjlvNVp2MnBsQWNVN3ItTG9nNFFDdHV3RUlDY3JnVVIteFpoV0tFSzBoLXkteDJyQmotUU8xYjRtaw?oc=5",
-      "datetime": 1797422610,
-      "category": "business",
-      "related_tickers": []
-    },
-    {
-      "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-      "datetime": 1797422401,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "The mortgage market is 'frozen,' says MBA economist",
-      "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-      "datetime": 1797422401,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "datetime": 1797422401,
-      "category": "top news",
-      "related_tickers": []
-    },
-    {
-      "headline": "Dutch PM says he told Trump MATCH Act is a 'bad, bad bill' - Reuters",
-      "summary": "Dutch PM says he told Trump MATCH Act is a 'bad, bad bill'  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcEJXV0RHT19xdy1tMFg1QS1ld0pWWTlHR0NiQU1CVi1VbTkyd0RTQkRCUTRuaElYTTZlLWo1a0h0dVZoTHd3ZENtcW5teW81Y0M1TXZ5OWxtTGFOYWhGcF9ZZXRXaWJJSWt2QTM3Mml4aVRYbmViNkQ4aThJN1Zyb0J3OUtQZ3dHQUZGTnZMRmQyRDkwXzZZX1RCMkdwU0wzWFZV?oc=5",
-      "datetime": 1797419836,
-      "category": "business",
-      "related_tickers": [
-        "PM",
-        "HTHT"
-      ]
     }
   ]
 }
